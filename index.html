@@ -115,6 +115,11 @@ body{
 }
 
 .news-card{
+
+    display:flex;
+    gap:25px;
+    align-items:center;
+
     padding:25px;
 
     border-radius:24px;
@@ -130,6 +135,21 @@ body{
 .news-card:hover{
     transform:scale(1.02);
     background:rgba(255,255,255,0.1);
+}
+
+.news-image{
+    width:220px;
+    height:130px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,0.15);
+}
+
+.news-content{
+    flex:1;
 }
 
 .news-date{
@@ -157,7 +177,7 @@ body{
 <!-- TOP IMAGE -->
 
 <div class="hero">
-    <img src="banner.png" alt="banner">
+    <img src="9c9c9839-2ac9-49f9-a1c0-89e6605156b9.png" alt="banner">
 </div>
 
 <!-- MAIN GLASS -->
@@ -198,20 +218,26 @@ body{
 
     <div class="news-box">
 
-        <!-- NEWS 1 -->
-
         <div class="news-card">
 
-            <div class="news-date">
-                May 27, 2026
-            </div>
+            <img class="news-image"
+            src="godzilla.png"
+            alt="godzilla">
 
-            <div class="news-head">
-                🦖 A godzilka-hunt has begun in the game, along with UGC.
-            </div>
+            <div class="news-content">
 
-            <div class="news-text">
-                Collect 10 Godzillas in the game and get an exclusive badge!
+                <div class="news-date">
+                    May 27, 2026
+                </div>
+
+                <div class="news-head">
+                    🦖 A godzilka-hunt has begun in the game, along with UGC.
+                </div>
+
+                <div class="news-text">
+                    Collect 10 Godzillas in the game and get an exclusive badge!
+                </div>
+
             </div>
 
         </div>
